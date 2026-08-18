@@ -21,7 +21,7 @@ version = 0.1
 # (list) Application requirements
 requirements = python3,pygame
 
-# (str) Supported orientations
+# (str) Supported orientations (landscape, portrait, or all)
 orientation = landscape
 
 # (bool) Fullscreen mode
@@ -36,7 +36,7 @@ android.api = 33
 # (int) Minimum API supported
 android.minapi = 21
 
-# (str) Android NDK architecture
+# (str) Android NDK architecture (arm64-v8a target for fast & stable build)
 android.archs = arm64-v8a
 
 # (bool) Enable AndroidX support
@@ -44,7 +44,7 @@ android.androidx = True
 
 [buildozer]
 
-# (int) Log level
+# (int) Log level (2 = detailed debug output)
 log_level = 2
 
 # (int) Display warning if buildozer is run as root
