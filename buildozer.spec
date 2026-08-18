@@ -39,9 +39,6 @@ android.minapi = 21
 # (str) Android NDK architecture
 android.archs = arm64-v8a
 
-# (str) Android build-tools version
-android.build_tools_version = 33.0.2
-
 # (bool) Enable AndroidX support
 android.androidx = True
 
